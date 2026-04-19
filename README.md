@@ -352,7 +352,7 @@ python train.py --data audit_data_v2.jsonl
 - **Dataset size**: 125 examples is small. The forensic reasoning quality is high but more examples — especially MEDIUM-risk scenarios — would improve calibration.
 - **Generation speed**: ~15 tokens/second on RTX 3050. A 300-token response takes ~20 seconds. This is a hardware constraint, not a model issue.
 - **Not a substitute for a real audit**: ARAM is a reasoning aid and educational tool. It should flag areas for deeper investigation, not replace professional judgment.
-
+- **Benchmark size and statistical significance**: The 20-scenario evaluation benchmark is insufficient for statistical significance — at this sample size, the 25 percentage point accuracy gap (70% vs 45%) has wide    confidence intervals and should be interpreted as directional rather than definitive. A robust evaluation would require 200+ held-out scenarios with balanced representation across risk levels and fraud pattern      types. The current benchmark is best understood as a proof-of-concept signal that fine-tuning transfers forensic reasoning patterns, not a statistically validated performance claim.
 ---
 
 ## What's Next
