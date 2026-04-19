@@ -365,4 +365,4 @@ python train.py --data audit_data_v2.jsonl
 
 ## License
 
-MIT
+No license
