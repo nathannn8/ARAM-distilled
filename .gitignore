@@ -1,0 +1,48 @@
+# Environment
+.env
+.env.*
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model weights (too large for GitHub — host on HuggingFace)
+model_output/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.gguf
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+wandb/
+runs/
+
+# Temporary / scratch files
+*.tmp
+*.bak
